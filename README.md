@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/junksidetm/wasm"><img src="https://img.shields.io/badge/GitHub-Main-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Main" /></a>
+  <a href="https://github.com/mrdarksidetm/wasm"><img src="https://img.shields.io/badge/GitHub-Main-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Main" /></a>
   <a href="https://codeberg.org/mrdarksidetm/wasm"><img src="https://img.shields.io/badge/Codeberg-Mirror-2185d0?style=flat-square&logo=codeberg&logoColor=white" alt="Codeberg Mirror" /></a>
   <a href="https://gitlab.com/mrdarksidetm/wasm"><img src="https://img.shields.io/badge/GitLab-Mirror-fc6d26?style=flat-square&logo=gitlab&logoColor=white" alt="GitLab Mirror" /></a>
-  <a href="https://github.com/junksidetm/wasm/actions/workflows/main.yml"><img src="https://github.com/junksidetm/wasm/actions/workflows/main.yml/badge.svg" alt="CI Build Status" /></a>
+  <a href="https://github.com/mrdarksidetm/wasm/actions/workflows/main.yml"><img src="https://github.com/mrdarksidetm/wasm/actions/workflows/main.yml/badge.svg" alt="CI Build Status" /></a>
   <a href="https://m3.material.io/"><img src="https://img.shields.io/badge/Design-Material_3_Expressive-0061A4?style=flat-square" alt="Material 3 Expressive" /></a>
   <a href="https://developer.android.com/jetpack/compose"><img src="https://img.shields.io/badge/UI-Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" /></a>
   <a href="https://developer.android.com/training/data-storage/room"><img src="https://img.shields.io/badge/Storage-Room_SQLite-3DDC84?style=flat-square&logo=sqlite&logoColor=white" alt="Room SQLite" /></a>
-  <a href="https://github.com/junksidetm/wasm/releases/tag/v0.11.4"><img src="https://img.shields.io/badge/Release-v0.11.4-blue?style=flat-square" alt="Latest Release" /></a>
+  <a href="https://github.com/mrdarksidetm/wasm/releases/tag/v0.11.4"><img src="https://img.shields.io/badge/Release-v0.11.4-blue?style=flat-square" alt="Latest Release" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Privacy-100%25_Offline-success?style=flat-square" alt="100% Offline" /></a>
 </p>
 
@@ -29,13 +29,13 @@
 > If downloading via the GitHub Actions "Artifacts" table at the bottom of the workflow page, GitHub automatically bundles artifacts into `.zip` archives. Use the direct link above for the pure `.apk`.
 
 <p align="center">
-  <a href="https://github.com/junksidetm/wasm/releases/latest/download/wasm-universal-release.apk">
+  <a href="https://github.com/mrdarksidetm/wasm/releases/latest/download/wasm-universal-release.apk">
     <img src="assests/images/Direct%20Link%20Frame%20Badge.svg" alt="Direct APK Download" width="250" />
   </a>
 </p>
 
-- 🔒 **SHA-256 Checksum**: [wasm-universal-release.apk.sha256](https://github.com/junksidetm/wasm/releases/latest/download/wasm-universal-release.apk.sha256)
-- 📦 **GitHub Releases Portal**: [Browse Latest Release](https://github.com/junksidetm/wasm/releases/latest)
+- 🔒 **SHA-256 Checksum**: [wasm-universal-release.apk.sha256](https://github.com/mrdarksidetm/wasm/releases/latest/download/wasm-universal-release.apk.sha256)
+- 📦 **GitHub Releases Portal**: [Browse Latest Release](https://github.com/mrdarksidetm/wasm/releases/latest)
 
 ## 🌟 Key Features
 
@@ -126,7 +126,7 @@ Wasm/
 
 ## 👤 Developer & Philosophy
 
-Built with ❤️ by **Abhijeet Yadav** ([@junksidetm](https://github.com/junksidetm)).
+Built with ❤️ by **Abhijeet Yadav** ([@mrdarksidetm](https://github.com/mrdarksidetm)).
 
 Wasm is built on the **Local-First Privacy Philosophy**: personal chat archives and memories belong solely on the user's device, never on a third-party server.
 
@@ -134,7 +134,7 @@ Wasm is built on the **Local-First Privacy Philosophy**: personal chat archives 
 
 ## 🌐 Source Mirrors
 
-- **Main (GitHub)**: [github.com/junksidetm/wasm](https://github.com/junksidetm/wasm)
+- **Main (GitHub)**: [github.com/mrdarksidetm/wasm](https://github.com/mrdarksidetm/wasm)
 - **Mirror (Codeberg)**: [codeberg.org/mrdarksidetm/wasm](https://codeberg.org/mrdarksidetm/wasm)
 - **Mirror (GitLab)**: [gitlab.com/mrdarksidetm/wasm](https://gitlab.com/mrdarksidetm/wasm)
 
@@ -147,8 +147,8 @@ This project is licensed under the [Apache License 2.0](LICENSE).
 ---
 
 <div align="center">
-<a href="https://github.com/junksidetm/junksidetm.github.io">
-  <img src="https://raw.githubusercontent.com/junksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
+<a href="https://github.com/mrdarksidetm/mrdarksidetm.github.io">
+  <img src="https://raw.githubusercontent.com/mrdarksidetm/assests/981a029b9f59b8ed581bbee9be318c86da52dcca/Images/Codium/Codium%20Banner/SVG/Codium%20-%20Banner%20Black.svg" width="360"></a>
 <br><br>
 <sub>
 <p>This repository is a part of `"Codeium"`. A part of Darkside Studio.

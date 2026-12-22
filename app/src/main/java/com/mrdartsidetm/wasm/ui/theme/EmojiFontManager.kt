@@ -40,7 +40,7 @@ enum class EmojiPackOption(
         bundledAssetPath = null,
         bundledVersion = "16.0",
         description = "Facebook & Messenger emoji style",
-        downloadUrl = "https://raw.githubusercontent.com/junksidetm/wasm/v0.12.0/app/src/main/assets/fonts/facebook_emoji.ttf",
+        downloadUrl = "https://raw.githubusercontent.com/mrdarksidetm/wasm/v0.12.0/app/src/main/assets/fonts/facebook_emoji.ttf",
         approxSizeLabel = "37.6 MB"
     ),
     IOS(
@@ -49,8 +49,8 @@ enum class EmojiPackOption(
         bundledAssetPath = null,
         bundledVersion = "26.4",
         description = "Apple-style glossy emoji glyphs",
-        downloadUrl = "https://raw.githubusercontent.com/junksidetm/wasm/v0.12.0/app/src/main/assets/fonts/ios_emoji.ttf",
-        fallbackDownloadUrl = "https://raw.githubusercontent.com/junksidetm/assests/main/Emojis/iOS%2026.4.ttf",
+        downloadUrl = "https://raw.githubusercontent.com/mrdarksidetm/wasm/v0.12.0/app/src/main/assets/fonts/ios_emoji.ttf",
+        fallbackDownloadUrl = "https://raw.githubusercontent.com/mrdarksidetm/assests/main/Emojis/iOS%2026.4.ttf",
         approxSizeLabel = "30.0 MB"
     ),
     CUSTOM(

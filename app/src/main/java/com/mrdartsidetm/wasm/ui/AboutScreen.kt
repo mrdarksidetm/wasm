@@ -364,7 +364,7 @@ fun AboutScreen(
                     Column {
                         ListItem(
                             headlineContent = { Text("Abhijeet Yadav", fontWeight = FontWeight.Bold) },
-                            supportingContent = { Text("Developer • junksidetm / mrdarksidetm") },
+                            supportingContent = { Text("Developer • mrdarksidetm / mrdarksidetm") },
                             leadingContent = {
                                 Image(
                                     painter = painterResource(id = R.drawable.developer),
@@ -376,7 +376,7 @@ fun AboutScreen(
                                 )
                             },
                             colors = ListItemDefaults.colors(containerColor = Color.Transparent),
-                            modifier = Modifier.clickable { openUrl("https://github.com/junksidetm/wasm") }
+                            modifier = Modifier.clickable { openUrl("https://github.com/mrdarksidetm/wasm") }
                         )
 
                         Row(
@@ -386,7 +386,7 @@ fun AboutScreen(
                             horizontalArrangement = Arrangement.spacedBy(10.dp)
                         ) {
                             Surface(
-                                onClick = { openUrl("https://github.com/junksidetm/wasm") },
+                                onClick = { openUrl("https://github.com/mrdarksidetm/wasm") },
                                 shape = RoundedCornerShape(100),
                                 color = MaterialTheme.colorScheme.surfaceContainerHighest,
                                 modifier = Modifier.weight(1f)
@@ -453,17 +453,17 @@ fun AboutScreen(
                         trailingContent = { Icon(Icons.Rounded.ArrowForwardIos, contentDescription = null, modifier = Modifier.size(14.dp)) },
                         index = 0,
                         count = 6,
-                        onClick = { openUrl("https://github.com/junksidetm/wasm/releases/latest") }
+                        onClick = { openUrl("https://github.com/mrdarksidetm/wasm/releases/latest") }
                     )
 
                     JuneAboutTile(
                         title = "Open Source Repository",
-                        subtitle = "github.com/junksidetm/wasm (Main)",
+                        subtitle = "github.com/mrdarksidetm/wasm (Main)",
                         leadingIcon = { Icon(Icons.Rounded.Code, contentDescription = null) },
                         trailingContent = { Icon(Icons.Rounded.ArrowForwardIos, contentDescription = null, modifier = Modifier.size(14.dp)) },
                         index = 1,
                         count = 6,
-                        onClick = { openUrl("https://github.com/junksidetm/wasm") }
+                        onClick = { openUrl("https://github.com/mrdarksidetm/wasm") }
                     )
 
                     JuneAboutTile(
@@ -591,7 +591,7 @@ fun AboutScreen(
                                 Version 2.0, January 2004
                              http://www.apache.org/licenses/
 
-        Copyright 2026 Abhijeet Yadav / junksidetm
+        Copyright 2026 Abhijeet Yadav / mrdarksidetm
 
         Licensed under the Apache License, Version 2.0 (the "License");
         you may not use this file except in compliance with the License.
